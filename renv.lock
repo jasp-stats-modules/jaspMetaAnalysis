@@ -5,6 +5,10 @@
       {
         "Name": "CRAN",
         "URL": "https://packagemanager.posit.co/cran/2026-12-11"
+      },
+      {
+        "Name": "BioCsoft",
+        "URL": "https://packagemanager.posit.co/bioconductor/2026-12-11/packages/3.24/bioc"
       }
     ]
   },
